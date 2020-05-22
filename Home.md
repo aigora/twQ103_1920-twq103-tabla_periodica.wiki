@@ -13,18 +13,28 @@ Justo debajo podemos observar la tabla periódica escrita por sus símbolos y or
 
 Una vez hemos accedido a las opciones del menú, empezando por la primera, guardamos las credenciales de todas las personas que quieran hacerlo, además de poder introducir tantas personas como quieras por vez.
 
-img 3
+![](https://github.com/aigora/twQ103_1920-twq103-tabla_periodica/blob/master/Images/img3.jpg)
 
 En la segunda opción podemos revisar quienes han querido introducir sus credenciales, guardandose por orden de entrada.
 
-img 4
+![](https://github.com/aigora/twQ103_1920-twq103-tabla_periodica/blob/master/Images/img4.jpg)
 
 Con la tercera opción del menú, puesto que el conocimiento de todos los elementos de la tabla periódica no es sabido por todos, hemos decidido que cada uno introduzca uno de los 118 elementos existentes y le damos información sobre este.
 
-img 5
+![](https://github.com/aigora/twQ103_1920-twq103-tabla_periodica/blob/master/Images/img5.jpg)
 
 Las opciones cuatro y cinco serán unos cuestionarios de preguntas, las cuales tendrán asociadas unas puntuaciones que serán reveladas al final del cuestionario. 
 
-img 6
+### Cuestionario 1
 
-img 7
+![](https://github.com/aigora/twQ103_1920-twq103-tabla_periodica/blob/master/Images/img6.jpg)
+
+
+
+
+### Cuestionario 2
+
+![](https://github.com/aigora/twQ103_1920-twq103-tabla_periodica/blob/master/Images/img7.jpg)
+
+
+Y con esto ya pasamos al final de trabajo pulsando la tecla seis, la cual dará por terminado el programa y con ello nuestro trabajo.
